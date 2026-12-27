@@ -1,0 +1,6 @@
+{
+  "name": "Shop Photo Editor",
+  "description": "Simple bilingual (Bangla & English) passport photo editor for photo studios. Step 1: responsive layout built with plain HTML, CSS, and vanilla JavaScript ES modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

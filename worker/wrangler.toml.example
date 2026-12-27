@@ -1,0 +1,14 @@
+# Example Cloudflare Wrangler config (no secrets inside this file!)
+name = "shop-photo-editor-ai"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+# Comma-separated list of exact site origins allowed to call this Worker
+ALLOWED_ORIGINS = "https://your-shop-site.example.com,http://localhost:5500"
+
+# Set optional shared passphrase via CLI (never hardcode in files):
+#   wrangler secret put SHOP_ACCESS_KEY
